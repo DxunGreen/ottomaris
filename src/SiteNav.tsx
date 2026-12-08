@@ -24,6 +24,10 @@ const headers: NavHeader[] = [
       title: "GEOG 560 Annotated Bibliography",
       href: "/projects/geog-560-annotated-bibliography",
       description: "My final project for GEOG 560 at Oregon State University.",
+    }, {
+      title: "Eroaded Watersheds",
+      href: "/projects/eroaded-watersheds",
+      description: "My final project for GEOG 370 at Oregon State University.",
     }]
   },
 ]
