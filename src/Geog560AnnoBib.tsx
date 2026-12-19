@@ -1,3 +1,4 @@
+import Citation from "./components/ui/citation";
 import { SiteFrame } from "./SiteFrame"
 
 type Entry = {
@@ -97,7 +98,7 @@ export function Geog560AnnoBib() {
         <ul className="flex flex-col gap-5">
         {entries.map((entry) => (
           <li className="text-base">
-            <p className="ps-5 md:ps-10 -indent-5 md:-indent-10">{entry.citation}<a className="hover:bg-muted hover:text-blue-400 focus:bg-muted focus:text-blue-400 rounded-sm px-1" href={entry.link}>{entry.link}</a></p>
+            <Citation citation={entry.citation} link={entry.link}/>
             <div className="ms-5 md:ms-10 mbs-2">
               <p>Summary: <span className="text-muted-foreground">{entry.summary}</span></p>
               <p className="mbs-2">Reflection: <span className="text-muted-foreground">{entry.reflection}</span></p>

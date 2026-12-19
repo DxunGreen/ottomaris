@@ -1,5 +1,6 @@
 import { SiteFrame } from "./SiteFrame"
 import EroadedPNG from "./assets/eroaded-watersheds.png"
+import Citation from "./components/ui/citation";
 
 const design = [
   "This map is intended to educate a general audience in the Pacific Northwest about the potential impact of the revision of the US Forest Service’s 2001 Roadless Rule. The impact is visualized in two ways.",
@@ -65,7 +66,7 @@ export function EroadedWatersheds() {
           {reflection.map((ReportParagraph))}
           <h2 className="text-lg my-5 text-center">References</h2>
           {sources.map((source) => (
-            <p className="ps-5 md:ps-10 -indent-5 md:-indent-10">{source.citation}<a className="hover:bg-muted hover:text-blue-400 focus:bg-muted focus:text-blue-400 rounded-sm px-1" href={source.link}>{source.link}</a></p>
+            <Citation citation={source.citation} link={source.link}/>
           ))}
         </div>
       </div>
