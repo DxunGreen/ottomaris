@@ -3,7 +3,7 @@ import { createRoot } from "react-dom/client"
 import { BrowserRouter, Route, Routes } from "react-router"
 
 import "./index.css"
-import App from "./App.tsx"
+import Home from "./home.tsx"
 import Geog560AnnoBib from "./projects/geog560-annobib.tsx"
 import EroadedWatersheds from "./projects/eroaded-watersheds.tsx"
 import PageNotFound from "./page-not-found.tsx"
@@ -14,7 +14,7 @@ createRoot(document.getElementById("root")!).render(
     <ThemeProvider>
       <BrowserRouter>
         <Routes>
-          <Route index element={<App />} />
+          <Route index element={<Home />} />
 
           <Route path="projects">
             <Route path="geog-560-annotated-bibliography" element={<Geog560AnnoBib />} />

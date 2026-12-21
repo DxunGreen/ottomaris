@@ -1,6 +1,6 @@
 import { SiteFrame } from "./components/ui/site-frame"
 
-export function App() {
+export function Home() {
   return (
     <SiteFrame>
         <div className="flex flex-col gap-6 self-center bg-black px-10 py-10 max-w-300 rounded-sm">
@@ -14,4 +14,4 @@ export function App() {
   )
 }
 
-export default App
+export default Home
