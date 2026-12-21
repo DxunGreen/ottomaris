@@ -1,4 +1,4 @@
-import { SiteNav } from "./SiteNav"
+import { SiteNav } from "./site-nav"
 
 export function SiteFrame({children, ...props}: React.ComponentProps<"div">) {
   return (

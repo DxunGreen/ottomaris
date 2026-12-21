@@ -1,5 +1,5 @@
 import { Link } from "react-router"
-import { SiteFrame } from "./SiteFrame"
+import { SiteFrame } from "./components/ui/site-frame"
 
 export function PageNotFound() {
   return (

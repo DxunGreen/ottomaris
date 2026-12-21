@@ -1,5 +1,6 @@
-import Citation from "./components/ui/citation";
-import { SiteFrame } from "./SiteFrame"
+import Citation from "../components/ui/citation";
+import { SiteFrame } from "../components/ui/site-frame"
+
 
 type Entry = {
   citation: string;

@@ -4,9 +4,9 @@ import { BrowserRouter, Route, Routes } from "react-router"
 
 import "./index.css"
 import App from "./App.tsx"
-import Geog560AnnoBib from "./Geog560AnnoBib.tsx"
-import EroadedWatersheds from "./EroadedWatersheds.tsx"
-import PageNotFound from "./PageNotFound.tsx"
+import Geog560AnnoBib from "./projects/geog560-annobib.tsx"
+import EroadedWatersheds from "./projects/eroaded-watersheds.tsx"
+import PageNotFound from "./page-not-found.tsx"
 import { ThemeProvider } from "@/components/theme-provider.tsx"
 
 createRoot(document.getElementById("root")!).render(

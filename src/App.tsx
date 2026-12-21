@@ -1,4 +1,4 @@
-import { SiteFrame } from "./SiteFrame"
+import { SiteFrame } from "./components/ui/site-frame"
 
 export function App() {
   return (

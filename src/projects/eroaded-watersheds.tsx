@@ -1,6 +1,6 @@
-import { SiteFrame } from "./SiteFrame"
-import EroadedPNG from "./assets/eroaded-watersheds.png"
-import Citation from "./components/ui/citation";
+import Citation from "@/components/ui/citation";
+import { SiteFrame } from "../components/ui/site-frame"
+import EroadedPNG from "../assets/eroaded-watersheds.png"
 
 const design = [
   "This map is intended to educate a general audience in the Pacific Northwest about the potential impact of the revision of the US Forest Service’s 2001 Roadless Rule. The impact is visualized in two ways.",
