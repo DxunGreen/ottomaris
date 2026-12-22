@@ -56,18 +56,20 @@ const sources: Source[] = [{
 export function EroadedWatersheds() {
   return (
     <SiteFrame>
-      <div className="flex flex-col gap-10 self-center bg-black px-10 md:px-20 py-10 max-w-300 rounded-sm">
-        <h1 className="text-lg text-center">GEOG 370 Cartography, Fall 2026, Oregon State University</h1>
-        <img src={EroadedPNG}/>
-        <div>
-          <h2 className="text-lg mbe-5 text-center">Explanatory Report</h2>
-          {design.map(ReportParagraph)}
-          <h3 className="my-2">Revision and Reflection</h3>
-          {reflection.map((ReportParagraph))}
-          <h2 className="text-lg my-5 text-center">References</h2>
-          {sources.map((source) => (
-            <Citation citation={source.citation} link={source.link}/>
-          ))}
+      <div className="flex flex-col md:gap-10 self-center bg-black p-2 md:p-10 max-w-400 rounded-sm">
+        <div className="flex flex-col lg:flex-row gap-5 md:gap-10 self-center lg:items-start lg:top">
+          <img className="lg:max-w-1/2 lg:max-h-screen lg:sticky lg:top-0 lg:py-5" src={EroadedPNG}/>
+          <div className="px-2 md:px-0">
+            <h1 className="text-lg text-center">GEOG 370 Cartography, Fall 2026, Oregon State University</h1>
+            <h2 className="text-lg mbe-5 text-center">Explanatory Report</h2>
+            {design.map(ReportParagraph)}
+            <h3 className="my-2 font-bold">Revision and Reflection</h3>
+            {reflection.map((ReportParagraph))}
+            <h2 className="text-lg my-5 text-center">References</h2>
+            {sources.map((source) => (
+              <Citation citation={source.citation} link={source.link}/>
+            ))}
+          </div>
         </div>
       </div>
     </SiteFrame>

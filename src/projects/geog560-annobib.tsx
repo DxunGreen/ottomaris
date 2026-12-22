@@ -89,7 +89,7 @@ const entries: Entry[] = [{
 export function Geog560AnnoBib() {
   return (
     <SiteFrame>
-      <div className="flex flex-col gap-5 self-center bg-black px-10 md:px-20 py-10 max-w-300 rounded-sm">
+      <div className="flex flex-col gap-5 self-center bg-black px-5 md:px-10 lg:px-20 py-10 max-w-300 rounded-sm">
         <h1 className="text-lg text-center">Annotated Bibliography</h1>
         <div className="text-center">
           <h2 className="text-lg">Uses of GIS in Water Resource Management in the Pacific Northwest</h2>
