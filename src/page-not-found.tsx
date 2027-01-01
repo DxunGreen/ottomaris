@@ -8,7 +8,7 @@ export function PageNotFound() {
           <h1 className="text-lg self-center">Page Not Found!</h1>
           <div>
             <p>Things may have shifted around since you were last here.</p>
-            <p><Link to="/">Click Here</Link> to return to the homepage.</p>
+            <p><Link className="text-blue-300 hover:bg-muted hover:text-blue-400 focus:bg-muted focus:text-blue-400" to="/">Click Here</Link> to return to the homepage.</p>
           </div>
         </div>
     </SiteFrame>
